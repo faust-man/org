@@ -11,6 +11,12 @@ docker run --rm -p 8080:80 upper-volga-guide
 
 Откройте http://localhost:8080. Страницы `/map` и `/routes` также доступны напрямую. Для загрузки подложки OpenStreetMap на странице карты требуется интернет.
 
+## Публикация в GitHub Pages
+
+В настройках репозитория откройте **Settings → Pages → Build and deployment** и выберите **GitHub Actions** в поле **Source**. Процесс **Deploy to GitHub Pages** собирает и публикует сайт при отправке изменений в `main`. Его также можно запустить вручную во вкладке **Actions**.
+
+Адрес проекта — [faust-man.github.io/org/](https://faust-man.github.io/org/). Карта доступна по `/#/map` относительно пути проекта, маршруты — по `/#/routes`.
+
 ## Локальная разработка
 
 Нужен Node.js 20.19+ или 22.12+.
